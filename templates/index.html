@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>DebugMate AI</title>
+  <link rel="stylesheet" href="/static/style.css" />
+  <script defer src="/static/script.js"></script>
+</head>
+<body>
+
+  <div class="app-container">
+
+    <header class="header">
+      <h1>🐞 DebugMate <span>AI</span></h1>
+      <p>Agentic AI based Code Debugging Assistant</p>
+    </header>
+
+    <div class="card">
+
+      <label>Programming Language</label>
+      <select id="language">
+        <option>Python</option>
+        <option>Java</option>
+        <option>C</option>
+        <option>C++</option>
+      </select>
+
+      <label>Paste your code</label>
+      <textarea id="code" placeholder='Example: print("hello"'></textarea>
+
+      <button onclick="debugCode()">Analyze & Debug</button>
+
+    </div>
+
+    <div class="result-card hidden" id="resultCard">
+      <h3>🧠 Debug Result</h3>
+
+      <div class="section error">
+        <h4>❌ Error</h4>
+        <pre id="error"></pre>
+      </div>
+
+      <div class="section fix">
+        <h4>✅ Fix</h4>
+        <pre id="fix"></pre>
+      </div>
+
+      <div class="section code">
+        <h4>⭐ Corrected Code</h4>
+        <pre id="corrected"></pre>
+      </div>
+
+      <div class="section explanation">
+        <h4>📘 Explanation</h4>
+        <pre id="explanation"></pre>
+      </div>
+    </div>
+
+    <footer>
+      DebugMate AI · Local LLM · Agentic AI
+    </footer>
+
+  </div>
+
+</body>
+</html>
